@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Satya Tej Enumula: Head of SOC and Cybersecurity Architect">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b16"/>
+      <stop offset="0.55" stop-color="#0a1830"/>
+      <stop offset="1" stop-color="#071224"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="1" stop-color="#4f8cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1d3a5c" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00e5ff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+    <style>
+      .name { font: 700 54px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; letter-spacing: 0.5px; }
+      .role { font: 600 22px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: url(#accent); letter-spacing: 2px; }
+      .meta { font: 400 17px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #9fb3c8; }
+      .mono { font: 500 14px 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .ok   { fill: #3ddc97; }
+      .dim  { fill: #6b829c; }
+      .warn { fill: #ffb547; }
+      .cy   { fill: #00e5ff; }
+      .sweep { animation: sweep 6s linear infinite; transform-origin: 1010px 160px; }
+      @keyframes sweep { to { transform: rotate(360deg); } }
+      .blip { animation: blip 3s ease-in-out infinite; }
+      .b2 { animation-delay: 1s; } .b3 { animation-delay: 2s; }
+      @keyframes blip { 0%,100% { opacity: 0.15; } 50% { opacity: 1; } }
+      .scanline { animation: scan 5s linear infinite; }
+      @keyframes scan { from { transform: translateY(-120px); } to { transform: translateY(340px); } }
+      .l1,.l2,.l3,.l4 { opacity: 0; animation: type 8s steps(1) infinite; }
+      .l2 { animation-delay: 0.8s; } .l3 { animation-delay: 1.6s; } .l4 { animation-delay: 2.4s; }
+      @keyframes type { 0% { opacity: 0; } 4% { opacity: 1; } 92% { opacity: 1; } 100% { opacity: 0; } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect class="scanline" x="0" y="0" width="1200" height="120" fill="url(#scan)"/>
+
+    <!-- left: identity -->
+    <rect x="60" y="62" width="6" height="150" rx="3" fill="url(#accent)"/>
+    <text x="88" y="112" class="name">Satya Tej Enumula</text>
+    <text x="90" y="152" class="role">HEAD OF SOC · CYBERSECURITY ARCHITECT</text>
+    <text x="90" y="188" class="meta">Detection &amp; response · SOC automation · AI agents for security</text>
+    <text x="90" y="212" class="meta">Hyderabad, India</text>
+
+    <!-- terminal feed -->
+    <g transform="translate(90 240)">
+      <text class="mono l1" x="0" y="0"><tspan class="cy">soc@satya:~$</tspan><tspan class="dim"> socpilot triage alert.json</tspan></text>
+      <text class="mono l2" x="0" y="20"><tspan class="ok">[✓]</tspan><tspan class="dim"> 14 IOCs extracted · 16 intel sources queried in parallel</tspan></text>
+      <text class="mono l3" x="0" y="40"><tspan class="warn">[!]</tspan><tspan class="dim"> verdict: MALICIOUS · ATT&amp;CK T1566.001 · CVE-2023-36884 in KEV</tspan></text>
+      <text class="mono l4" x="0" y="60"><tspan class="ok">[✓]</tspan><tspan class="dim"> response plan ready </tspan><tspan class="cy cursor">█</tspan></text>
+    </g>
+
+    <!-- right: radar -->
+    <circle cx="1010" cy="160" r="150" fill="url(#glow)"/>
+    <g fill="none" stroke="#1f6f8b" stroke-width="1">
+      <circle cx="1010" cy="160" r="120" opacity="0.9"/>
+      <circle cx="1010" cy="160" r="84" opacity="0.7"/>
+      <circle cx="1010" cy="160" r="48" opacity="0.6"/>
+      <path d="M890 160H1130M1010 40V280" opacity="0.5"/>
+    </g>
+    <g class="sweep">
+      <path d="M1010 160 L1130 160 A120 120 0 0 0 1094.85 75.15 Z" fill="#00e5ff" opacity="0.16"/>
+      <path d="M1010 160 L1130 160" stroke="#00e5ff" stroke-width="2" opacity="0.9"/>
+    </g>
+    <circle class="blip" cx="1062" cy="112" r="5" fill="#ff4d6d"/>
+    <circle class="blip b2" cx="958" cy="206" r="4" fill="#ffb547"/>
+    <circle class="blip b3" cx="1080" cy="214" r="4" fill="#3ddc97"/>
+    <circle cx="1010" cy="160" r="4" fill="#00e5ff"/>
+
+    <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#1d3a5c" stroke-width="2"/>
+  </g>
+</svg>
