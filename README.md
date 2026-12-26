@@ -6,6 +6,7 @@
   <a href="https://esatyatej1.github.io/SatyaEnumula_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0a1830?style=for-the-badge&logo=githubpages&logoColor=00e5ff" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/satya-tej-enumula/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/esatyatej1/socpilot-mcp"><img src="https://img.shields.io/badge/Featured-SOCPilot%20MCP-8A2BE2?style=for-the-badge&logo=shield&logoColor=white" alt="Featured: SOCPilot MCP"></a>
+  <a href="https://github.com/esatyatej1/SysPulse-Taskbar-Monitor"><img src="https://img.shields.io/badge/New-SysPulse%20for%20Windows%2011-0078D4?style=for-the-badge" alt="New: SysPulse for Windows 11"></a>
 </p>
 
 ## 👋 About me
@@ -66,6 +67,20 @@ claude mcp add socpilot -- uvx \
 </td>
 </tr>
 </table>
+
+---
+
+## 📊 New: SysPulse for Windows 11
+
+<a href="https://github.com/esatyatej1/SysPulse-Taskbar-Monitor"><img src="https://raw.githubusercontent.com/esatyatej1/SysPulse-Taskbar-Monitor/main/docs/demo.webp" alt="SysPulse showing network speed, CPU, GPU and RAM in the Windows 11 taskbar" width="100%"></a>
+
+**[SysPulse](https://github.com/esatyatej1/SysPulse-Taskbar-Monitor) puts live CPU, GPU, RAM, network speed and GPU temperature right in the Windows 11 taskbar.** Free and open source, built the way I'd want any tool on my own network to be built:
+
+- 🔒 **No admin rights, no driver, no telemetry.** It makes no network connections at all
+- ✅ **Releases you can verify:** built in public by GitHub Actions, with checksums and build attestations
+- 🪶 **84 KB**, installed in two clicks
+
+**[⬇️ Download for Windows 11](https://github.com/esatyatej1/SysPulse-Taskbar-Monitor/releases/latest/download/SysPulseSetup.exe)** · [Website](https://esatyatej1.github.io/SysPulse-Taskbar-Monitor/) · [Source code](https://github.com/esatyatej1/SysPulse-Taskbar-Monitor)
 
 ---
 
