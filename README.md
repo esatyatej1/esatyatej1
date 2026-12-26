@@ -98,7 +98,7 @@ claude mcp add socpilot -- uvx \
 
 | | Project | What it does | Built with |
 |:-:|---|---|---|
-| 💳 | **[FinDuo](https://github.com/esatyatej1/FinDuo)** | Personal and couples finance platform: accounts, cards, EMIs, budgets, deduplicated bulk imports and an **AI finance assistant**. | Flutter · FastAPI · PostgreSQL |
+| 💳 | **FinDuo** | Personal and couples finance platform: accounts, cards, EMIs, budgets, deduplicated bulk imports and an **AI finance assistant**. | Flutter · FastAPI · PostgreSQL |
 | 💹 | **[Finance-Pro](https://github.com/esatyatej1/Finance-Pro)** | AI wealth mentor that adapts its advice to each stage of life. | React · TypeScript · FastAPI · Groq |
 | 🩺 | **[Skin-AI-Lab](https://github.com/esatyatej1/Skin-AI-Lab)** | **DCGAN** that generates synthetic skin-lesion images, then measures how they change a cancer classifier's accuracy. Flask dashboard included. | Python · TensorFlow · Flask |
 | 🤖 | **[LinkedIn-Free-Auto-Poster](https://github.com/esatyatej1/LinkedIn-Free-Auto-Poster)** | Hands-off LinkedIn posting: Gemini makes the visuals, Cerebras writes the copy. | Python |
